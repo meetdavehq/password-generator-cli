@@ -1,4 +1,4 @@
-# password-generator-cli
+﻿# password-generator-cli
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-339933?logo=node.js&logoColor=white)](#)
@@ -27,7 +27,7 @@ People use weak online generators or `Math.random`. Apps need a local CSPRNG pas
 ## Installation
 
 ```bash
-git clone https://github.com/Davebot498/password-generator-cli.git
+git clone https://github.com/meetdavehq/password-generator-cli.git
 cd password-generator-cli
 node bin/pwgen.js --length=24 --symbols
 ```
@@ -64,6 +64,16 @@ secure password generator cli, crypto random password node, generate env secret
 ## Credits
 
 Build100 project #21.
+
+
+## Author
+
+Built by **Dave** ([@meetdavehq](https://github.com/meetdavehq)) as part of the Build100 challenge.
+
+- Portfolio: [meetdave.space](https://meetdave.space)
+- GitHub: [github.com/meetdavehq](https://github.com/meetdavehq)
+- Email: olumefundavid@gmail.com
+
 
 ---
 
